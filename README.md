@@ -48,5 +48,5 @@ Dataset used: [Prodigy Data Science Datasets – Task 4](https://github.com/Prod
 ---
 
 ## 🔗 Repository Links
-- LinkedIn Post: *(Add your LinkedIn post link once published)*
+- LinkedIn Post: https://www.linkedin.com/posts/sushanth-babu-tammali-b3348a299_datascience-internship-python-share-7399482277447028738-A1Pu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEgm0dcB_ZBoL0FZUxZ-Lvaj_nG-GVjeds8
 - GitHub Repo: *(This repository itself)*
